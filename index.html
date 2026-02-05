@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bug2Build - Transform Ideas Into Reality</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Playfair+Display:wght@700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Floating Logo -->
+    <div class="floating-logo">
+        <div class="logo-shape">🐛</div>
+        <div class="logo-text">Bug2Build</div>
+    </div>
+
+    <!-- Bubble Navigation -->
+    <div class="nav-bubble" id="navBubble">
+        <button class="nav-toggle" onclick="toggleNav()">☰</button>
+        <ul class="nav-links-bubble">
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#events">Events</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-left">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="hero-badge">🚀 OPEN SOURCE COMMUNITY</div>
+            <h1 class="hero-title">
+                Turn Bugs<br>
+                Into <span>Brilliant</span><br>
+                Builds
+            </h1>
+            <div class="hero-stats">
+                <div class="stat-box">
+                    <div class="number">500+</div>
+                    <div class="label">Active Members</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">50+</div>
+                    <div class="label">Projects Built</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">100+</div>
+                    <div class="label">Events Hosted</div>
+                </div>
+                <div class="stat-box">
+                    <div class="number">20+</div>
+                    <div class="label">Industry Partners</div>
+                </div>
+            </div>
+        </div>
+        <div class="hero-right">
+            <p class="hero-description">
+                <strong>Bug2Build</strong> is an open-source, not-for-profit, student-led community that brings together students, developers, and professionals to learn, share knowledge, and collaborate on impactful projects.
+            </p>
+            <div class="feature-pills">
+                <div class="pill">💡 Innovation</div>
+                <div class="pill">🤝 Collaboration</div>
+                <div class="pill">🎓 Learning</div>
+                <div class="pill">🚀 Growth</div>
+            </div>
+            <div class="cta-buttons">
+                <a href="#contact" class="btn btn-primary">Join Community</a>
+                <a href="#about" class="btn btn-secondary">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="about-container">
+            <div class="section-header">
+                <span class="section-label">WHAT WE OFFER</span>
+                <h2 class="section-title">Your Journey Starts Here</h2>
+            </div>
+            <div class="cards-container">
+                <div class="tilt-card reveal">
+                    <div class="card-number">01</div>
+                    <div class="card-icon">⚡</div>
+                    <h3 class="card-title">Learn & Grow</h3>
+                    <p class="card-desc">
+                        Real-world technical and research experience through our programs, workshops, and mentorship opportunities. Build skills that matter.
+                    </p>
+                </div>
+                <div class="tilt-card reveal">
+                    <div class="card-number">02</div>
+                    <div class="card-icon">💡</div>
+                    <h3 class="card-title">Build & Innovate</h3>
+                    <p class="card-desc">
+                        Transform your ideas into impactful projects. From open-source development to research papers, we provide the platform.
+                    </p>
+                </div>
+                <div class="tilt-card reveal">
+                    <div class="card-number">03</div>
+                    <div class="card-icon">👥</div>
+                    <h3 class="card-title">Connect & Lead</h3>
+                    <p class="card-desc">
+                        Join a vibrant network of passionate individuals. Collaborate, lead initiatives, and build connections that last forever.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Events Timeline -->
+    <section class="events" id="events">
+        <div class="events-container">
+            <div class="section-header">
+                <span class="section-label">UPCOMING EVENTS</span>
+                <h2 class="section-title" style="color: var(--navy);">What's Happening</h2>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot">🚀</div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">March 15, 2026</span>
+                        <h3 class="timeline-title">Bug2Build Hackathon</h3>
+                        <p class="timeline-desc">
+                            48-hour coding marathon to build innovative solutions. Join developers from across the country for an unforgettable experience.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot">💻</div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">March 22, 2026</span>
+                        <h3 class="timeline-title">Open Source Bootcamp</h3>
+                        <p class="timeline-desc">
+                            Learn how to contribute to open-source projects. From your first PR to becoming a maintainer.
+                        </p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal">
+                    <div class="timeline-dot">🎤</div>
+                    <div class="timeline-content">
+                        <span class="timeline-date">April 5, 2026</span>
+                        <h3 class="timeline-title">Tech Talk Series</h3>
+                        <p class="timeline-desc">
+                            Industry leaders share insights on cutting-edge technologies, career paths, and the future of tech.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section class="team" id="team">
+        <div class="team-container">
+            <div class="section-header">
+                <span class="section-label">OUR TEAM</span>
+                <h2 class="section-title" style="color: var(--navy);">Meet The Crew</h2>
+            </div>
+            <div class="team-grid">
+                <div class="team-card reveal">
+                    <div class="team-avatar">👨‍💻</div>
+                    <h3 class="team-name">Alex Rivera</h3>
+                    <div class="team-role">Founder & Lead</div>
+                    <p class="team-bio">Passionate about building communities and fostering innovation in technology.</p>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-avatar">👩‍💻</div>
+                    <h3 class="team-name">Priya Sharma</h3>
+                    <div class="team-role">Technical Lead</div>
+                    <p class="team-bio">Expert in open-source development and mentoring aspiring developers.</p>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-avatar">👨‍🎓</div>
+                    <h3 class="team-name">Jordan Chen</h3>
+                    <div class="team-role">Events Manager</div>
+                    <p class="team-bio">Creating unforgettable experiences that bring the community together.</p>
+                </div>
+                <div class="team-card reveal">
+                    <div class="team-avatar">👩‍🎓</div>
+                    <h3 class="team-name">Maya Patel</h3>
+                    <div class="team-role">Community Lead</div>
+                    <p class="team-bio">Building connections and ensuring everyone feels welcome and valued.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="contact-container">
+            <div class="contact-content">
+                <h2>Let's Build Together</h2>
+                <p>
+                    Ready to join the movement? We're always excited to connect with passionate individuals who want to make an impact.
+                </p>
+                <div class="contact-methods">
+                    <div class="contact-item">
+                        <div class="contact-icon">📧</div>
+                        <div class="contact-text">
+                            <div class="contact-label">Email Us</div>
+                            <div class="contact-value">hello@bug2build.in</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">💬</div>
+                        <div class="contact-text">
+                            <div class="contact-label">Join Discord</div>
+                            <div class="contact-value">discord.gg/bug2build</div>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon">🐙</div>
+                        <div class="contact-text">
+                            <div class="contact-label">GitHub</div>
+                            <div class="contact-value">github.com/bug2build</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="contact-visual">🚀</div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-about">
+                <h3>Bug2Build</h3>
+                <p>
+                    An open-source, student-led community dedicated to fostering innovation, collaboration, and technological growth. Join us in building the future.
+                </p>
+            </div>
+            <div class="footer-section">
+                <h4>Community</h4>
+                <ul class="footer-links">
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#events">Events</a></li>
+                    <li><a href="#team">Team</a></li>
+                    <li><a href="#">Contributors</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Resources</h4>
+                <ul class="footer-links">
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">Blog</a></li>
+                    <li><a href="#">Projects</a></li>
+                    <li><a href="#">Partnership</a></li>
+                </ul>
+            </div>
+            <div class="footer-section">
+                <h4>Connect</h4>
+                <ul class="footer-links">
+                    <li><a href="#">GitHub</a></li>
+                    <li><a href="#">Discord</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>© 2026 Bug2Build. Built with 💚 by the community. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
